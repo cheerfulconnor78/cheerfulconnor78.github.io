@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bangyan Huang</title>
+  <meta name="description" content="Bangyan Huang - Computer Engineering student at the University of Michigan specializing in Computer Architecture and VLSI Design.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-container">
+    <nav class="navbar">
+      <a href="#home" class="nav-brand" onclick="switchTab('home')">Bangyan Huang</a>
+      
+      <div class="nav-tabs">
+        <button class="nav-tab active" data-tab="home" onclick="switchTab('home')">About</button>
+        <button class="nav-tab" data-tab="work-projects" onclick="switchTab('work-projects')">Projects</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="content-area">
+
+    <!-- ==================== HOME / ABOUT TAB ==================== -->
+    <section id="tab-home" class="tab-pane active">
+      <div class="intro-section about-layout">
+        <div class="profile-column">
+          <img src="profile_linkedin.jpg" alt="Bangyan Huang" class="profile-photo">
+          <div class="icon-links">
+            <a href="https://www.linkedin.com/in/bangyanh" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17V10.67H6.24V17H8.34M7.29 9.81A1.22 1.22 0 1 0 7.29 7.37 1.22 1.22 0 0 0 7.29 9.81M17.76 17V13.53C17.76 11.67 16.77 10.52 15.17 10.52 14.12 10.52 13.5 11.1 13.22 11.62H13.19V10.67H11.18C11.21 11.27 11.18 17 11.18 17H13.28V13.47C13.28 13.28 13.3 13.09 13.36 12.95 13.52 12.57 13.88 12.18 14.48 12.18 15.27 12.18 15.66 12.78 15.66 13.66V17H17.76Z"/></svg>
+            </a>
+            <a href="https://github.com/cheerfulconnor78" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <a href="Bangyan_Resume_W27-1.pdf" target="_blank" rel="noopener" title="Resume (PDF)" aria-label="Resume PDF">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 2 5 5h-5V4zM8 13h8v1.5H8V13zm0 3.5h8V18H8v-1.5zm0-7h3.5V11H8V9.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h1 class="name-title" style="margin-bottom: 1rem;">Bangyan Huang</h1>
+          
+          <p class="intro-bio">
+            I am a Computer Engineering student at the University of Michigan (expected December 2027), studying <strong>Computer Architecture</strong> and <strong>VLSI Design</strong>. This summer, I will be joining <a href="https://www.densityai.com/" target="_blank" rel="noopener" class="text-link"><strong>DensityAI</strong></a> as a design verification intern.
+          </p>
+          <p class="intro-bio">
+            I am broadly interested in full-stack chip design, with experience spanning from compiler and programming abstractions down to the device level. Currently, I am investigating co-design for autonomous vehicles and navigation, as well as ML architecture and systems across both the edge and server scales.
+          </p>
+          <p class="contact-note">
+            The best way to reach me is via email at bany at umich dot edu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS TAB ==================== -->
+    <section id="tab-work-projects" class="tab-pane">
+      <div class="intro-section">
+        <h1 class="name-title">Projects</h1>
+      </div>
+
+      <div class="project-list">
+        <!-- 1. Dual-Clock Edge Navigation SoC (TSMC 65 nm) -->
+        <article class="project-item">
+          <div class="project-head">
+            <h2 class="project-name">
+              <a href="eecs427_edge_nav_slides.pdf" target="_blank" rel="noopener">Dual-Clock Edge Navigation SoC</a>
+            </h2>
+            <a href="eecs427_edge_nav_slides.pdf" target="_blank" rel="noopener" class="text-link" style="font-size: 0.88rem;">Slides (PDF) ↗</a>
+          </div>
+          <p class="project-desc">
+            TSMC 65 nm 16-bit RISC SoC with 200 MHz frontend and 1 GHz backend featuring custom 8 kb 6T SRAM, fused MAC, CORDIC, and digital CIM
+          </p>
+          <a href="edge_nav_soc_dieshot.png" target="_blank" rel="noopener">
+            <img src="edge_nav_soc_dieshot.png" alt="Dual-Clock Edge Navigation SoC Annotated Die Shot" class="project-dieshot">
+          </a>
+        </article>
+
+        <!-- 2. Sensor-Fusion ASIC Tapeout -->
+        <article class="project-item">
+          <div class="project-head">
+            <h2 class="project-name">
+              <a href="https://github.com/umigv/umarv-sensorfusion-tapeout" target="_blank" rel="noopener">SkyWater 130 nm Sensor-Fusion ASIC Tapeout</a>
+            </h2>
+            <a href="https://github.com/umigv/umarv-sensorfusion-tapeout" target="_blank" rel="noopener" class="text-link" style="font-size: 0.88rem;">GitHub ↗</a>
+          </div>
+          <p class="project-desc">
+            SkyWater 130 nm 26e shuttle tapeout with microcoded SR-UKF, bit-serial IEEE-754 FPU, and CORDIC LiDAR motion-compensation pipeline
+          </p>
+          <div class="project-links">
+            <a href="sensor_fusion_chip_report.pdf" target="_blank" rel="noopener" class="text-link">Report (PDF) ↗</a>
+          </div>
+          <a href="sensorfusion_layout.png" target="_blank" rel="noopener">
+            <img src="sensorfusion_layout.png" alt="SkyWater 130 nm Sensor-Fusion ASIC Final Layout and Block Placement Map" class="project-poster">
+          </a>
+        </article>
+
+        <!-- 3. Out-of-Order RISC-V SoC -->
+        <article class="project-item">
+          <div class="project-head">
+            <h2 class="project-name">
+              <a href="eecs472_ooo_report.pdf" target="_blank" rel="noopener">Out-of-Order RISC-V SoC with Hardware Graphics</a>
+            </h2>
+            <a href="eecs472_ooo_report.pdf" target="_blank" rel="noopener" class="text-link" style="font-size: 0.88rem;">Report (PDF) ↗</a>
+          </div>
+          <p class="project-desc">
+            N-way superscalar P6 RV32IM-Zicsr OoO processor with hardware triangle rasterizer and RTOS support running Minecraft and DOOM on FPGA
+          </p>
+          <a href="ooo_arch_diagram.png" target="_blank" rel="noopener">
+            <img src="ooo_arch_diagram.png" alt="High-level architecture of the Out-of-Order RISC-V Processor and Hardware Rasterizer" class="project-poster">
+          </a>
+        </article>
+
+        <!-- 4. EECS 570: CXL-Pooled Memory Architectures for DLRM Training -->
+        <article class="project-item">
+          <div class="project-head">
+            <h2 class="project-name">CXL-Pooled Memory Architectures for DLRM Training</h2>
+          </div>
+          <p class="project-desc">
+            CXL memory pooling with Murphi-verified MSI+E+COUP coherence, delta writebacks, and near-memory pooling with deduplication for DLRM training
+          </p>
+          <div class="project-links">
+            <a href="mesi_coup_report.pdf" target="_blank" rel="noopener" class="text-link">Coherence Report (PDF) ↗</a>
+            <a href="eecs570_dlrm_poster.pdf" target="_blank" rel="noopener" class="text-link">Project Poster (PDF) ↗</a>
+          </div>
+          <a href="eecs570_dlrm_poster.pdf" target="_blank" rel="noopener">
+            <img src="eecs570_dlrm_poster.png" alt="EECS 570 Poster: Improving Performance for Cost-Effective DLRM Training" class="project-poster">
+          </a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Bangyan Huang &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
